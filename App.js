@@ -1167,7 +1167,6 @@ const styles = StyleSheet.create({
   statV:    { fontSize:11, fontWeight:'900', letterSpacing:0.5 },
   statL:    { fontSize:7,  fontWeight:'700', letterSpacing:2 },
 
-  // Footer
   footer:   { alignItems:'center', gap:3 },
   footTxt:  { fontSize:7, fontWeight:'700', letterSpacing:2.5 },
   clearTxt: { fontSize:7, fontWeight:'600', letterSpacing:1, textDecorationLine:'underline' },
